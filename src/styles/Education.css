@@ -1,0 +1,103 @@
+/* Education.css */
+
+.education-container {
+  max-width: 700px;
+}
+
+/* Main card */
+.edu-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: 0 8px 8px 0;
+  padding: 1.8rem;
+  transition: border-color 0.2s;
+}
+
+.edu-card:hover {
+  border-color: var(--green);
+  border-left-color: var(--green);
+}
+
+/* Top row */
+.edu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Degree name */
+.edu-degree {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+/* College name */
+.edu-college {
+  color: var(--green);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+/* Year badge */
+.edu-year {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Thin line inside card */
+.edu-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.2rem 0;
+}
+
+/* Coursework label */
+.edu-courses-label {
+  font-family: var(--font-mono);
+  color: var(--green);
+  font-size: 0.75rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Coursework grid */
+.edu-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.5rem;
+}
+
+.edu-courses-grid span {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  padding: 0.3rem 0;
+  padding-left: 1rem;
+  border-left: 2px solid var(--border);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.edu-courses-grid span:hover {
+  border-left-color: var(--green);
+  color: var(--text-primary);
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .edu-header {
+    flex-direction: column;
+  }
+
+  .edu-courses-grid {
+    grid-template-columns: 1fr;
+  }
+}

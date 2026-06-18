@@ -1,0 +1,98 @@
+/* Projects.css */
+
+/* Responsive 3 column grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.2rem;
+}
+
+/* Project card */
+.project-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.project-card:hover {
+  border-color: var(--green);
+  transform: translateY(-3px);
+}
+
+/* Featured project gets green top border */
+.project-card.featured {
+  border-top: 3px solid var(--green);
+}
+
+/* Top row */
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* // 01 number label */
+.project-number {
+  font-family: var(--font-mono);
+  color: var(--green);
+  font-size: 0.78rem;
+}
+
+/* GitHub link */
+.project-github {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.project-github:hover {
+  color: var(--green);
+}
+
+/* Project title */
+.project-title {
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Project description */
+.project-desc {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.75;
+  flex: 1;
+}
+
+/* Tech badges */
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.project-tech-badge {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 3px;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
